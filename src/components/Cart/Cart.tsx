@@ -76,6 +76,7 @@ export default function Cart() {
                 </div>
 
                 {/* Количество */}
+                <div className="flex items-center justify-between">
                 <div className="flex items-center rounded-lg border border-neutral-200">
                   <button
                     onClick={() => decreaseFromCart(item.id)}
@@ -98,11 +99,8 @@ export default function Cart() {
                   </button>
                 </div>
 
-                {/* Цена и удаление */}
-                //
-                /*сделать на одном уровне колво и сумму */
-                <div className="flex flex-row justify-between">
-                <div className="flex items-center gap-3">
+                  {/* Цена и удаление */}
+                  <div className="flex flex-wrap items-center justify-between gap-2">
                   <p className="min-w-25 text-right text-sm font-semibold text-neutral-900">
                     {(item.price * item.quantity).toLocaleString("ru-RU")} ₸
                   </p>
