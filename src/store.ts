@@ -93,7 +93,12 @@ export const useProductStore = create<productStore>()(
           cart: state.cart.map((p) => (p.id === id ? product : p)),
         })),
     }),
-    { name: "product-storage" },
+    {
+      name: "product-storage",
+      partialize: (state) => ({
+        cart: state.cart,
+      }),
+    },
   ),
 );
 
